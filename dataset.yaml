@@ -1,0 +1,11 @@
+path: yolo_dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: person
+  1: car
+  2: dog
+  3: cat
+  4: chair
